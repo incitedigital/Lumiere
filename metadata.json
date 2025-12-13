@@ -1,0 +1,8 @@
+{
+  "name": "Lumiere Tour Guide",
+  "description": "An AR-style tourism companion that identifies landmarks, fetches real-time history, and provides narrated audio tours.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
